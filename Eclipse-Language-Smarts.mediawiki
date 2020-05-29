@@ -41,7 +41,7 @@ With Eclipse as the host IDE, the following features are available to participan
 | ✔️
 | ✔️
 | ✔️
-| N/A
+| ✖️
 | ✔️
 | ✔️
 | ✔️
@@ -66,8 +66,8 @@ With Eclipse as the host IDE, the following features are available to participan
 | Go to Definition
 | ✔️
 | ➖
-| ➖
-| N/A
+| ✖️
+| ✖️
 | ➖
 | ➖
 | ➖
@@ -79,8 +79,8 @@ With Eclipse as the host IDE, the following features are available to participan
 | Peek Definition
 | ✔️
 | ➖
-| ➖
-| N/A
+| ✖️
+| ✖️
 | ➖
 | ➖
 | ➖
@@ -92,8 +92,8 @@ With Eclipse as the host IDE, the following features are available to participan
 | Preview Definition
 | ✔️
 | ➖
-| ➖
-| N/A
+| ✖️
+| ✖️
 | ➖
 | ➖
 | ➖
@@ -105,8 +105,8 @@ With Eclipse as the host IDE, the following features are available to participan
 | Peek References
 | ✔️
 | ➖
-| ➖
-| N/A
+| ✖️
+| ✖️
 | ➖
 | ➖
 | ➖
@@ -151,8 +151,8 @@ With Eclipse as the host IDE, the following features are available to participan
 | ✔️
 | ✔️
 | ✔️
-| N/A
-| N/A
+| ✖️
+| ✖️
 |-
 | Syntax Coloring
 | ✔️
@@ -167,8 +167,9 @@ With Eclipse as the host IDE, the following features are available to participan
 | ✔️
 | ✔️
 |}
-'''Legend'''
-{| class="wikitable" 
+'''Note:''' The above table only lists popular languages. The absence of a language does not imply it will not be accessible in a shared session. While language smarts will be present for most languages, at the very least, participants will be able to view and edit all types of source.
+
+'''Legend'''{| class="wikitable" 
 |-
 ! Symbol
 ! Description
@@ -177,15 +178,14 @@ With Eclipse as the host IDE, the following features are available to participan
 | Feature present
 |-
 | ➖
-| Feature absent
+| Feature not yet supported
+|-
+| ✖️
+| Feature not supported by Eclipse
 |-
 | 🏃
 | Feature in development
-|-
-| N/A
-| Feature not supported by host IDE
 |}
-
 {| class="wikitable" 
 |-
 ! Abbr.

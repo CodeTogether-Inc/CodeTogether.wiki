@@ -1,0 +1,208 @@
+With Eclipse as the host IDE, the following features are available to participants in your shared session.
+
+'''CodeTogether v1.2'''
+{| class="wikitable" 
+|-
+! 
+! colspan="5" | Common
+! colspan="2" | WTP
+! CDT
+! PDT
+! PyDev
+! WWD
+|-
+| 
+| Java
+| JS
+| HTML
+| CSS
+| Json
+| XML
+| JSP
+| C/C++
+| PHP
+| Python
+| Generic
+|-
+| Completion
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ➖
+| ✔️
+| ✔️
+| 🏃
+| ✔️
+| 🏃
+|-
+| As-you-type Validation
+| ✔️
+| ✔️
+| ✔️
+| N/A
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| 🏃
+| ✔️
+| ✔️
+|-
+| Problem Markers
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+|-
+| Go to Definition
+| ✔️
+| ➖
+| ➖
+| N/A
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+|-
+| Peek Definition
+| ✔️
+| ➖
+| ➖
+| N/A
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+|-
+| Preview Definition
+| ✔️
+| ➖
+| ➖
+| N/A
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+|-
+| Peek References
+| ✔️
+| ➖
+| ➖
+| N/A
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+|-
+| Outline
+| ✔️
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+| 🏃
+|-
+| Hover
+| ✔️
+| ➖
+| ➖
+| ➖
+| ✔️
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
+|-
+| Format
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| N/A
+| N/A
+|-
+| Syntax Coloring
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+| ✔️
+|}
+'''Legend'''
+{| class="wikitable" 
+|-
+! Symbol
+! Description
+|-
+| ✔️
+| Feature present
+|-
+| ➖
+| Feature absent
+|-
+| 🏃
+| Feature in development
+|-
+| N/A
+| Feature not supported by host IDE
+|}
+
+{| class="wikitable" 
+|-
+! Abbr.
+! Description
+|-
+| WTP
+| Web Tools Platform
+|-
+| CDT
+| C/C++ Development Tools
+|-
+| PDT
+| PHP Development Tools
+|-
+| PyDev
+| Python IDE for Eclipse
+|-
+| WWD
+| Wild Web Developer
+|}

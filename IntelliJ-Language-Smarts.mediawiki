@@ -12,7 +12,7 @@ When hosting from IntelliJ-based IDEs, the following features are available to p
 ! SQL
 ! PHP
 ! C#
-! TypeScript
+! TS
 |-
 | Completion
 | ✔️

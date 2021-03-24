@@ -1,6 +1,6 @@
 With Eclipse as the host IDE, the following features are available to participants in your shared session.
 
-'''CodeTogether v1.2'''
+'''CodeTogether 4.0'''
 {| class="wikitable" 
 |-
 ! 
@@ -156,42 +156,42 @@ With Eclipse as the host IDE, the following features are available to participan
 |-
 | Implementations
 | ✔️
+| ➖
 | ✖️
 | ✖️
 | ✖️
 | ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
 |-
 | Call Hierarchy
 | ✔️
+| ➖
 | ✖️
 | ✖️
 | ✖️
 | ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
 |-
 | Type Hierarchy
 | ✔️
+| ➖
 | ✖️
 | ✖️
 | ✖️
 | ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
-| ✖️
+| ➖
+| ➖
+| ➖
+| ➖
+| ➖
 |}
 '''Note:''' The above table only lists popular languages. The absence of a language does not imply it will not be accessible in a shared session. While language smarts will be present for most languages, at the very least, participants will be able to view and edit all types of source.
 

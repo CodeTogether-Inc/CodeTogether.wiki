@@ -1,6 +1,6 @@
 With Eclipse as the host IDE, the following features are available to participants in your shared session.
 
-'''CodeTogether 4.0'''
+'''CodeTogether 2022.1'''
 {| class="wikitable" 
 |-
 ! 
@@ -33,7 +33,7 @@ With Eclipse as the host IDE, the following features are available to participan
 | ➖
 | ✔️
 | ✔️
-| 🏃
+| ➖
 | ✔️
 | ✔️
 |-
@@ -46,7 +46,7 @@ With Eclipse as the host IDE, the following features are available to participan
 | ✔️
 | ✔️
 | ✔️
-| 🏃
+| ➖
 | ✔️
 | ✔️
 |-
@@ -194,7 +194,7 @@ With Eclipse as the host IDE, the following features are available to participan
 | ➖
 |-
 | Open Type
-| 🏃
+| ✔️
 | ➖
 | ✖️
 | ✖️

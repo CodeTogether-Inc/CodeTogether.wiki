@@ -1,6 +1,6 @@
 When hosting from IntelliJ-based IDEs, the following features are available to participants in your shared session.
 
-'''CodeTogether 4.0'''
+'''CodeTogether 2022.1.0'''
 {| class="wikitable" 
 |-
 ! 
